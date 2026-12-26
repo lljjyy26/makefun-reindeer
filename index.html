@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="makefun-slug" content="u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce">
+<meta name="makefun-wallet" content="56HzxpfTX1rQ5ED14YghAWEyxXNEA5GwJfsxVBXvvYRR">
+<meta name="description" content="Name Santa's backup reindeer in one English line: Procrastinator, Buffering, Ctrl+Z, and seventeen more emergency substitutes.">
+<title>Santa's Backup Reindeer — The One-Line Naming</title>
+<style>
+  :root{color-scheme:dark;--bg:#0b1026;--card:#171d3d;--ink:#fff7e6;--muted:#c9c3e8;--gold:#ffd166;--red:#ff5d73;--mint:#7bf1c8}
+  *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:ui-rounded,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#33407a 0,transparent 60%),radial-gradient(700px 420px at 0 110%,#5a1f3d 0,transparent 55%),var(--bg);color:var(--ink);display:grid;place-items:center;padding:24px}
+  main{width:min(760px,100%);text-align:center}
+  .kicker{letter-spacing:.18em;text-transform:uppercase;color:var(--mint);font-size:12px;font-weight:800}
+  h1{font-size:clamp(34px,7vw,64px);line-height:.98;margin:14px 0 12px}
+  h1 span{color:var(--gold)}
+  .sub{color:var(--muted);font-size:17px;margin:0 auto 28px;max-width:560px}
+  .card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:34px 26px;box-shadow:0 24px 70px rgba(0,0,0,.35);backdrop-filter:blur(10px)}
+  .label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800}
+  #name{font-size:clamp(38px,8vw,72px);font-weight:950;line-height:1;margin:14px 0 10px;color:var(--gold)}
+  #joke{font-size:clamp(19px,3.4vw,27px);line-height:1.35;min-height:2.7em;margin:0}
+  .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+  button{border:0;border-radius:999px;padding:14px 22px;font:inherit;font-weight:900;cursor:pointer;transition:transform .15s ease,filter .15s ease}
+  button:hover{transform:translateY(-2px);filter:brightness(1.06)}button:active{transform:translateY(0)}
+  button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+  #next{background:var(--red);color:white}#copy{background:var(--gold);color:#251600}#save{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.35)}
+  #status{min-height:24px;color:var(--mint);font-weight:700;margin-top:16px}
+  #saved{text-align:left;margin:26px auto 0;max-width:640px;color:var(--muted)}
+  #saved li{margin:8px 0}
+  footer{color:#8f89b8;font-size:13px;margin-top:26px}
+  .snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+  .snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:white;opacity:.75;animation:fall linear infinite}
+  @keyframes fall{to{transform:translateY(110vh) translateX(40px)}}
+  @media (max-width:560px){body{padding:16px}.card{padding:26px 18px}.row button{flex:1 1 100%}}
+  @media (prefers-reduced-motion:reduce){.snow{display:none}button{transition:none}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<main>
+  <div class="kicker">North Pole HR Department</div>
+  <h1>Santa's Backup Reindeer<br><span>The One-Line Naming</span></h1>
+  <p class="sub">Dasher called in sick. Blitzen is buffering. Santa needs a substitute — and every substitute comes with exactly one line.</p>
+  <section class="card" aria-live="polite">
+    <div class="label">Tonight's emergency reindeer · <span id="count">1 / 20</span></div>
+    <div id="name">Procrastinator</div>
+    <p id="joke">He'll pull the sleigh eventually — just not before a quick nap, a snack, and one more scroll.</p>
+    <div class="row">
+      <button id="next" type="button">Name another backup</button>
+      <button id="copy" type="button">Copy the one-liner</button>
+      <button id="save" type="button">Save to shortlist</button>
+    </div>
+    <div id="status" role="status"></div>
+  </section>
+  <ul id="saved" aria-label="Saved backup reindeer"></ul>
+  <footer>One reindeer. One line. Zero guarantees of on-time delivery. Press N for the next candidate.</footer>
+</main>
+<script>
+const roster=[
+["Procrastinator","He'll pull the sleigh eventually — just not before a quick nap, a snack, and one more scroll."],
+["Buffering","He flies beautifully, then freezes mid-sky while the North Pole loads."],
+["Ctrl+Z","Whenever Santa misses a rooftop, he simply undoes the last chimney."],
+["Low Battery","He starts at full speed and asks for a charger by the second continent."],
+["Group Chat","Nobody knows who invited him, but somehow he reads every flight plan."],
+["Free Trial","He is amazing for seven nights, then quietly asks Santa for a credit card."],
+["Autocorrect","He was supposed to be Dasher, but the sleigh roster had other plans."],
+["Wi-Fi","He only flies where the signal is strong and disappears in every tunnel."],
+["Monday","Nobody cheers when he arrives, but somehow the whole week depends on him."],
+["Plot Twist","He was the backup reindeer all along — and also, somehow, Santa's landlord."],
+["Snooze Button","He gives Santa nine extra minutes, repeatedly, until Christmas is technically Boxing Day."],
+["Side Quest","He will deliver the presents, right after helping one elf find a lost mitten."],
+["Terms & Conditions","Nobody read his contract, which is how he now owns half the North Pole."],
+["Airplane Mode","He is unreachable, unbothered, and somehow already at the destination."],
+["Update Required","He refuses to fly until Santa restarts the sleigh three times."],
+["Backup Singer","He cannot pull much, but his harmonies make the whole team sound expensive."],
+["Plot Armor","Storms, chimneys, and low doorways simply cannot hurt this reindeer."],
+["Left On Read","Santa texted him the route at midnight and received two blue ticks and silence."],
+["Carry-On","He fits under the seat, but only if Santa removes every single present."],
+["Deadline","He does nothing for eleven months, then delivers Christmas in one heroic night."]
+];
+let i=0,seen=new Set([0]);const nameEl=document.querySelector('#name'),jokeEl=document.querySelector('#joke'),statusEl=document.querySelector('#status'),savedEl=document.querySelector('#saved'),countEl=document.querySelector('#count');
+function show(n){i=(n+roster.length)%roster.length;seen.add(i);nameEl.textContent=roster[i][0];jokeEl.textContent=roster[i][1];countEl.textContent=`${seen.size} / ${roster.length}`;statusEl.textContent='';}
+function nextReindeer(){if(seen.size>=roster.length)seen=new Set([i]);const pool=roster.map((_,n)=>n).filter(n=>!seen.has(n));show(pool[Math.floor(Math.random()*pool.length)]);}
+document.querySelector('#next').addEventListener('click',nextReindeer);
+document.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='n'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)nextReindeer();});
+document.querySelector('#copy').addEventListener('click',async()=>{const text=`${roster[i][0]} — ${roster[i][1]}`;try{await navigator.clipboard.writeText(text);statusEl.textContent='Copied. Santa has been notified.';}catch{statusEl.textContent=text;}});
+document.querySelector('#save').addEventListener('click',()=>{const text=`${roster[i][0]} — ${roster[i][1]}`;if([...savedEl.children].some(li=>li.textContent===text)){statusEl.textContent='Already shortlisted. Great minds, same reindeer.';return;}const li=document.createElement('li');li.textContent=text;savedEl.append(li);statusEl.textContent='Shortlisted for emergency sleigh duty.';});
+const snow=document.querySelector('.snow');for(let s=0;s<36;s++){const f=document.createElement('i');f.style.left=Math.random()*100+'%';f.style.animationDuration=(6+Math.random()*8)+'s';f.style.animationDelay=(-Math.random()*10)+'s';f.style.opacity=.25+Math.random()*.6;snow.append(f);}
+</script>
+</body>
+</html>
