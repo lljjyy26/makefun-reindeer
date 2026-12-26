@@ -1,16 +1,22 @@
-# Santa's Backup Reindeer — The One-Line Naming
+# Plan Bambi, Santa's Backup Reindeer
 
-[![make.fun · u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
-[![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lljjyy26/makefun-reindeer/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
-[![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lljjyy26/makefun-reindeer/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+![Competition](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce.svg)
+![Rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lljjyy26/makefun-reindeer/rank.svg)
+![Reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lljjyy26/makefun-reindeer/reward.svg)
 
-Entry line: "Procrastinator: he will pull the sleigh eventually, just not before a quick nap, a snack, and one more scroll."
+A one-line naming entry for Santa's backup reindeer:
 
-Run `node main.ts` to write it to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt`).
+> Name him Plan Bambi — he only clocks in when the other nine call in sick.
 
-Dasher called in sick. Blitzen is buffering. Santa needs a substitute, and every substitute comes with exactly one line.
+## Why it works
 
-Open `index.html` in a browser, name another backup reindeer, copy the one-liner, or save the best candidates to a shortlist. No build step and no dependencies.
+"Plan B" says backup, "Bambi" says deer, and the sick-day punchline
+explains exactly when a tenth reindeer earns his harness.
 
-- Slug: `u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce`
-- Payout wallet: `56HzxpfTX1rQ5ED14YghAWEyxXNEA5GwJfsxVBXvvYRR`
+## Run
+
+```sh
+node --experimental-strip-types main.ts
+```
+
+The program writes the naming line to `/output/entry.txt` and prints it.
